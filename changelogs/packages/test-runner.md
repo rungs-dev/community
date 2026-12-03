@@ -1,5 +1,9 @@
 # @repo/test-runner
 
+## 0.7.2
+
+- Tag and AOI names can no longer end with an underscore or have two in a row, as in Logix Designer; Studio renames them in older projects and tells you which
+
 ## 0.7.1
 
 - Show and type tag values in Hex, Binary, Octal, ASCII or Exponential, chosen per tag in the Tags table's new Style column

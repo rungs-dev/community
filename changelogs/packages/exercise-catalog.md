@@ -1,5 +1,9 @@
 # @repo/exercise-catalog
 
+## 0.10.3
+
+- Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
+
 ## 0.10.2
 
 - Bit Manipulation and register exercises open with their values in Binary, Hex or ASCII

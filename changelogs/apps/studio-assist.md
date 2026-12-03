@@ -1,5 +1,10 @@
 # studio-assist
 
+## 0.2.19
+
+- Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
+- Tag and AOI names can no longer end with an underscore or have two in a row, as in Logix Designer; Studio renames them in older projects and tells you which
+
 ## 0.2.18
 
 - Paste tag rows copied from the Edit Tags tab of Logix Designer into the Tags table

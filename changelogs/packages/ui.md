@@ -1,5 +1,9 @@
 # @repo/ui
 
+## 0.2.3
+
+- Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
+
 ## 0.2.2
 
 - Show and type tag values in Hex, Binary, Octal, ASCII or Exponential, chosen per tag in the Tags table's new Style column

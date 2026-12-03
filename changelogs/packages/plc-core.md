@@ -1,5 +1,12 @@
 # @repo/plc-core
 
+## 0.16.0
+
+- Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
+- `.rungs` files keep the I/O Panel's pilot devices and InOut start values, and rungs.dev/rungs.schema.json describes the format for AI tools and editors
+- When an older Rungs Studio opens after a newer one saved your project, it asks you to reload instead of saving over your work
+- Tag and AOI names can no longer end with an underscore or have two in a row, as in Logix Designer; Studio renames them in older projects and tells you which
+
 ## 0.15.0
 
 - Show and type tag values in Hex, Binary, Octal, ASCII or Exponential, chosen per tag in the Tags table's new Style column

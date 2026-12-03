@@ -1,5 +1,9 @@
 # @repo/runtime
 
+## 0.6.1
+
+- `.rungs` files keep the I/O Panel's pilot devices and InOut start values, and rungs.dev/rungs.schema.json describes the format for AI tools and editors
+
 ## 0.6.0
 
 - Add `STRING` tags, text in quotes, and the string instructions, such as `CONCAT`, `FIND`, `MID`, `DTOS` and `STOD`

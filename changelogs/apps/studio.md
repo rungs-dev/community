@@ -1,5 +1,12 @@
 # studio
 
+## 1.10.0
+
+- Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
+- `.rungs` files keep the I/O Panel's pilot devices and InOut start values, and rungs.dev/rungs.schema.json describes the format for AI tools and editors
+- When an older Rungs Studio opens after a newer one saved your project, it asks you to reload instead of saving over your work
+- Tag and AOI names can no longer end with an underscore or have two in a row, as in Logix Designer; Studio renames them in older projects and tells you which
+
 ## 1.9.0
 
 - Paste tag rows copied from the Edit Tags tab of Logix Designer into the Tags table
