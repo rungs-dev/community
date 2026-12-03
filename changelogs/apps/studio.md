@@ -1,5 +1,9 @@
 # studio
 
+## 1.10.1
+
+- Studio examples open with push buttons, selector switches and potentiometers in the I/O panel
+
 ## 1.10.0
 
 - Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps
