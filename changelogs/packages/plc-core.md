@@ -1,5 +1,9 @@
 # @repo/plc-core
 
+## 0.17.0
+
+- A new potentiometer or ramp gets a range around its value, such as 0 to 10000 for 5000, instead of a fixed range for its data type
+
 ## 0.16.1
 
 - Studio examples open with push buttons, selector switches and potentiometers in the I/O panel

@@ -1,5 +1,11 @@
 # web
 
+## 1.13.1
+
+- Dragging a potentiometer moves its value from where it is, instead of jumping to the pointer
+- A new potentiometer or ramp gets a range around its value, such as 0 to 10000 for 5000, instead of a fixed range for its data type
+- Dragging a ramp shows the new setpoint in its field, and the ramp starts moving only when you let go
+
 ## 1.13.0
 
 - Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps

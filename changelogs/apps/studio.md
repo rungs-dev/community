@@ -1,5 +1,12 @@
 # studio
 
+## 1.10.2
+
+- A potentiometer or ramp in the I/O panel keeps one width, so its row no longer jumps as the value changes
+- Dragging a potentiometer moves its value from where it is, instead of jumping to the pointer
+- A new potentiometer or ramp gets a range around its value, such as 0 to 10000 for 5000, instead of a fixed range for its data type
+- Dragging a ramp shows the new setpoint in its field, and the ramp starts moving only when you let go
+
 ## 1.10.1
 
 - Studio examples open with push buttons, selector switches and potentiometers in the I/O panel
