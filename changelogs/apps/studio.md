@@ -1,5 +1,9 @@
 # studio
 
+## 1.10.3
+
+- The empty branch path warning now says to delete the path, not the whole branch
+
 ## 1.10.2
 
 - A potentiometer or ramp in the I/O panel keeps one width, so its row no longer jumps as the value changes

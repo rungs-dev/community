@@ -1,5 +1,9 @@
 # @repo/plc-compiler
 
+## 0.9.4
+
+- The empty branch path warning now says to delete the path, not the whole branch
+
 ## 0.9.3
 
 - Tag and AOI names can no longer end with an underscore or have two in a row, as in Logix Designer; Studio renames them in older projects and tells you which

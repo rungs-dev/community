@@ -1,5 +1,12 @@
 # web
 
+## 1.13.2
+
+- The home page now leads with courses and practice exercises, with a Start learning button and a new video of a learner solving an exercise
+- Show YouTube tutorial videos on the docs pages they explain
+- The empty branch path warning now says to delete the path, not the whole branch
+- Show a solution video on exercises that have one
+
 ## 1.13.1
 
 - Dragging a potentiometer moves its value from where it is, instead of jumping to the pointer
