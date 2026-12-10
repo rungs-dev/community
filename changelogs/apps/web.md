@@ -1,5 +1,9 @@
 # web
 
+## 1.14.0
+
+- Add a guide to how Plus groups work, linked from the Pricing page, and call group plans Plus groups everywhere
+
 ## 1.13.2
 
 - The home page now leads with courses and practice exercises, with a Start learning button and a new video of a learner solving an exercise
