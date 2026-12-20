@@ -1,5 +1,12 @@
 # studio-assist
 
+## 0.2.20
+
+- Open exercises from the Library, which now lists every course with your progress
+- Exercises now open in an Exercise tab in the editor, with more room to read what to build
+- Change a routine's language with the arrow on its tab or from the Library menu
+- Switch between your own AOI and your exercises without losing your work
+
 ## 0.2.19
 
 - Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps

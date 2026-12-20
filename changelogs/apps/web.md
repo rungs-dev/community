@@ -1,5 +1,10 @@
 # web
 
+## 1.14.1
+
+- Add a pilot devices video to the I/O Panel docs and a solution video to the Voting Lamp exercise
+- Switch between your own AOI and your exercises without losing your work
+
 ## 1.14.0
 
 - Add a guide to how Plus groups work, linked from the Pricing page, and call group plans Plus groups everywhere

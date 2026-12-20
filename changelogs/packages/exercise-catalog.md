@@ -1,5 +1,9 @@
 # @repo/exercise-catalog
 
+## 0.10.4
+
+- Change a routine's language with the arrow on its tab or from the Library menu
+
 ## 0.10.3
 
 - Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps

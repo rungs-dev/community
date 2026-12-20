@@ -1,5 +1,13 @@
 # studio
 
+## 1.11.0
+
+- Open exercises from the Library, which now lists every course with your progress
+- Exercises now open in an Exercise tab in the editor, with more room to read what to build
+- Change a routine's language with the arrow on its tab or from the Library menu
+- Switch between your own AOI and your exercises without losing your work
+- Remove Example AOIs and Instruction Examples from the Library, which now lists the courses instead
+
 ## 1.10.3
 
 - The empty branch path warning now says to delete the path, not the whole branch

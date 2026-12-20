@@ -1,5 +1,9 @@
 # @repo/plc-core
 
+## 0.18.0
+
+- Change a routine's language with the arrow on its tab or from the Library menu
+
 ## 0.17.0
 
 - A new potentiometer or ramp gets a range around its value, such as 0 to 10000 for 5000, instead of a fixed range for its data type

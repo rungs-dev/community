@@ -1,5 +1,9 @@
 # @repo/ladder-editor
 
+## 0.15.3
+
+- Change a routine's language with the arrow on its tab or from the Library menu
+
 ## 0.15.2
 
 - Ladder rungs on a phone use smaller text and tighter spacing, so more of a rung fits on screen
