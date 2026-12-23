@@ -1,5 +1,12 @@
 # web
 
+## 1.14.2
+
+- Add a counters video to the counter docs and a solution video to the Select Between exercise
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+- Choose the scan period of the simulation in the I/O panel, from 10 to 1000 ms
+- Show solution videos in Studio's Exercise tab, with a short version on phones
+
 ## 1.14.1
 
 - Add a pilot devices video to the I/O Panel docs and a solution video to the Voting Lamp exercise

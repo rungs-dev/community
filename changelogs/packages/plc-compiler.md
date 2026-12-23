@@ -1,5 +1,9 @@
 # @repo/plc-compiler
 
+## 0.9.5
+
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+
 ## 0.9.4
 
 - The empty branch path warning now says to delete the path, not the whole branch

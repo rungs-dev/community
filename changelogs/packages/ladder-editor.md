@@ -1,5 +1,9 @@
 # @repo/ladder-editor
 
+## 0.15.4
+
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+
 ## 0.15.3
 
 - Change a routine's language with the arrow on its tab or from the Library menu

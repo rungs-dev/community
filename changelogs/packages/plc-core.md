@@ -1,5 +1,9 @@
 # @repo/plc-core
 
+## 0.18.1
+
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+
 ## 0.18.0
 
 - Change a routine's language with the arrow on its tab or from the Library menu

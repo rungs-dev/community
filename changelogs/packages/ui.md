@@ -1,5 +1,9 @@
 # @repo/ui
 
+## 0.2.4
+
+- Show solution videos in Studio's Exercise tab, with a short version on phones
+
 ## 0.2.3
 
 - Operate Inputs in the I/O Panel as push buttons, emergency stops, selector switches and potentiometers, and watch Outputs as lamps

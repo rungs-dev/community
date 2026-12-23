@@ -1,5 +1,9 @@
 # @repo/exercise-catalog
 
+## 0.10.5
+
+- Show solution videos in Studio's Exercise tab, with a short version on phones
+
 ## 0.10.4
 
 - Change a routine's language with the arrow on its tab or from the Library menu

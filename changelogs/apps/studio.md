@@ -1,5 +1,14 @@
 # studio
 
+## 1.12.0
+
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+- Choose the scan period of the simulation in the I/O panel, from 10 to 1000 ms
+- The Library now keeps your courses open or closed when you refresh the page, and marks your next exercise only while you are doing courses
+- Relay keeps your chat when you open another AOI or exercise
+- Improve Relay's help with failed tests and with building your own AOI
+- Show solution videos in Studio's Exercise tab, with a short version on phones
+
 ## 1.11.0
 
 - Open exercises from the Library, which now lists every course with your progress

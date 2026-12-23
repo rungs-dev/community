@@ -1,5 +1,9 @@
 # @repo/runtime
 
+## 0.6.2
+
+- Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last
+
 ## 0.6.1
 
 - `.rungs` files keep the I/O Panel's pilot devices and InOut start values, and rungs.dev/rungs.schema.json describes the format for AI tools and editors
