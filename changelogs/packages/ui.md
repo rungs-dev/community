@@ -1,5 +1,9 @@
 # @repo/ui
 
+## 0.2.5
+
+- Fix accented and Japanese characters disappearing as you type them in Relay's question box in Firefox
+
 ## 0.2.4
 
 - Show solution videos in Studio's Exercise tab, with a short version on phones

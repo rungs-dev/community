@@ -1,5 +1,9 @@
 # studio
 
+## 1.12.1
+
+- Fix accented and Japanese characters disappearing as you type them in Relay's question box in Firefox
+
 ## 1.12.0
 
 - Run a ladder simulation rung by rung: set `Run by` to `Rung` in the I/O panel and see which rung ran last

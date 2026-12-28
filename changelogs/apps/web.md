@@ -1,5 +1,9 @@
 # web
 
+## 1.14.3
+
+- Exercise pages now have one Open in Studio button; choose Ladder Diagram or Structured Text in Studio
+
 ## 1.14.2
 
 - Add a counters video to the counter docs and a solution video to the Select Between exercise
